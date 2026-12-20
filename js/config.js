@@ -2,7 +2,7 @@
 // pixel: ID do Pixel da Meta (só números). Vazio = pixel desligado.
 // Links de checkout da Cakto: cole cada link quando o produto estiver criado.
 window.MC = {
-  pixel: '',
+  pixel: '1755206149592181',
   backRedirect: true,
   checkout: {
     main: '',      // Mi Casa por Etapas · US$ 9,90 (com os 4 order bumps no checkout)
