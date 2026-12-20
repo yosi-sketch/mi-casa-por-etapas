@@ -46,8 +46,8 @@ em.o{font-style:normal;color:var(--o)}
 .f b{font-family:Montserrat;font-weight:800}
 .f p{color:var(--muted);font-size:15px}
 .gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 4px 18px;margin-top:6px}
-.gal figure{flex:none;width:250px;scroll-snap-align:center}
-.gal img{border-radius:8px;box-shadow:0 10px 26px rgba(31,42,68,.18);background:#fff}
+.gal figure{flex:none;width:330px;scroll-snap-align:center}
+.gal img{border-radius:18px;box-shadow:0 12px 30px rgba(31,42,68,.22)}
 .gal figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center;font-weight:600}
 .hint{text-align:center;font-size:14px;color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
@@ -100,3 +100,6 @@ footer a{color:#C9D2E3}
  .sticky.show{display:block}
  .up-hero img{max-width:260px;margin:0 auto}
 }
+
+@media (min-width:861px){.gal{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.gal figure{width:auto}.hint{display:none}}
+.hero .visual{background:radial-gradient(circle at 50% 45%,rgba(242,140,40,.35),rgba(242,140,40,0) 62%)}
