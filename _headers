@@ -1,6 +1,5 @@
 /img/*
   Cache-Control: public, max-age=604800
-  Access-Control-Allow-Origin: *
 /css/*
   Cache-Control: public, max-age=86400
 /js/*
